@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F6F3EE"/>
+  <rect x="40" y="40" width="720" height="520" fill="none" stroke="#E2D9CD" stroke-width="2"/>
+  <circle cx="400" cy="270" r="68" fill="#EAE3D8"/>
+  <path d="M368 290 L400 245 L432 290 Z" fill="#C85A32" opacity="0.8"/>
+  <text x="400" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#6C665F" letter-spacing="2">ATELIER AINI</text>
+</svg>
